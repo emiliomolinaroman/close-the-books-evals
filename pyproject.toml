@@ -28,7 +28,10 @@ agents = ["claude-agent-sdk>=0.2"]
 ctb = "ctb_evals.cli:main"
 
 [project.urls]
+Repository = "https://github.com/emiliomolinaroman/close-the-books-evals"
 Methodology = "https://github.com/emiliomolinaroman/close-the-books-evals/blob/main/docs/methodology.md"
+Changelog = "https://github.com/emiliomolinaroman/close-the-books-evals/blob/main/CHANGELOG.md"
+Issues = "https://github.com/emiliomolinaroman/close-the-books-evals/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ctb_evals"]
