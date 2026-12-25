@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+Documentation only; no output, grade or number changed.
+
+* `docs/use-case.md`: one use of the package end to end, scoring the program of team A1 and the
+  direct answers on the 143 hidden-A packets and reading packet `H000` closely.
+  `tests/test_use_case.py` checks every quoted block and count against the committed
+  `results/per_record/` files.
+* `pyproject.toml`: repository, changelog and issues links.
+
 ## 1.3.0 (2026-11-08)
 
 A second pre-registered follow-up with new agent runs; no earlier output, grade or number changed.

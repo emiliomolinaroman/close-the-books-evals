@@ -162,8 +162,8 @@ clustered SEs, judge agreement), `ctb audit` (transcript isolation audit and tok
   assistant message from Claude Opus 5.5, only the listed tools, no path outside the folder, no
   permission denial.
 
-Details: [methodology](docs/methodology.md) · [eval card](docs/eval-card.md) ·
-[threats to validity](docs/threats-to-validity.md).
+Details: [methodology](docs/methodology.md), [eval card](docs/eval-card.md),
+[threats to validity](docs/threats-to-validity.md) and one worked [use case](docs/use-case.md).
 
 ## Repository layout
 
@@ -176,7 +176,7 @@ team_outputs/           what the agents delivered: programs, notes, public predi
 results/                summary.json, RESULTS.md, per-record outcomes, judge verdicts, isolation audit, runs.csv
 experiments/2026-11/    study definition, the 40-packet sample, the original scripts as run, practice-round notes,
                         the two pre-registered follow-ups
-docs/                   methodology, eval card, threats to validity
+docs/                   methodology, eval card, threats to validity, one worked use case
 ```
 
 ## Data and licences
